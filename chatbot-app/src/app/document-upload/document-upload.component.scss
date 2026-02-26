@@ -1,0 +1,94 @@
+.document-upload {
+  padding: 1rem;
+  border-top: 1px solid #ddd;
+  background: #f5f5f5;
+  margin-top: 0.5rem;
+}
+.drop-zone {
+  border: 2px dashed #ccc;
+  border-radius: 8px;
+  padding: 1.5rem;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s;
+}
+.drop-zone:hover,
+.drop-zone.drag-over {
+  border-color: #1976d2;
+  background: #e3f2fd;
+}
+.drop-zone button {
+  background: #1976d2;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.progress {
+  margin-top: 0.5rem;
+  position: relative;
+  height: 24px;
+  background: #e0e0e0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.progress-bar {
+  height: 100%;
+  background: #4caf50;
+  transition: width 0.2s;
+}
+.progress span {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 12px;
+  color: #333;
+}
+.error {
+  color: #c62828;
+  margin-top: 0.5rem;
+  font-size: 14px;
+}
+.document-list {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+}
+.document-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  background: white;
+  border-radius: 4px;
+  margin-bottom: 0.25rem;
+}
+.doc-name {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.doc-meta {
+  color: #666;
+  font-size: 0.9em;
+}
+.btn-delete {
+  background: #d32f2f;
+  color: white;
+  border: none;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+}
+.btn-delete:hover {
+  background: #b71c1c;
+}
+.hint {
+  color: #666;
+  font-size: 14px;
+  margin-top: 0.5rem;
+}

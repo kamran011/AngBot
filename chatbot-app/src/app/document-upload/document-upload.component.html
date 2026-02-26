@@ -1,0 +1,32 @@
+<div class="document-upload">
+  <h3>PDF Documents</h3>
+  <div
+    class="drop-zone"
+    [class.drag-over]="dragOver"
+    (drop)="onDrop($event)"
+    (dragover)="onDragOver($event)"
+    (dragleave)="onDragLeave()"
+  >
+    <input
+      type="file"
+      #fileInput
+      accept=".pdf"
+      (change)="onFileSelected($event)"
+      hidden
+    />
+    <p>Drop a PDF here or <button type="button" (click)="fileInput.click()">Choose file</button></p>
+  </div>
+  <div *ngIf="isUploading" class="progress">
+    <div class="progress-bar" [style.width.%]="uploadProgress"></div>
+    <span>Uploading...</span>
+  </div>
+  <p *ngIf="error" class="error">{{ error }}</p>
+  <ul class="document-list">
+    <li *ngFor="let doc of documents" class="document-item">
+      <span class="doc-name">{{ doc.original_filename }}</span>
+      <span class="doc-meta" *ngIf="doc.page_count">({{ doc.page_count }} pages)</span>
+      <button type="button" class="btn-delete" (click)="deleteDocument(doc.id)" title="Delete">Delete</button>
+    </li>
+  </ul>
+  <p *ngIf="documents.length === 0 && !isUploading" class="hint">No documents yet. Upload a PDF to add knowledge.</p>
+</div>

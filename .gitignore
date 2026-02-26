@@ -1,0 +1,42 @@
+# Environment and secrets (never commit API keys)
+.env
+*.env.local
+backend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+backend/venv/
+backend/.venv/
+*.egg-info/
+.eggs/
+*.egg
+
+# Angular / Node
+chatbot-app/node_modules/
+chatbot-app/dist/
+chatbot-app/.angular/
+*.log
+npm-debug.log*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backend runtime
+backend/uploads/
+backend/*.db
+backend/rag.db
+backend/database/*.db
+
+# Build / cache
+.cache/
